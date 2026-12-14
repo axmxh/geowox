@@ -1,1 +1,1 @@
-export const API_KEY = "AIzaSyChQa_hFexUDN2vhcjnDnRHKsSqEMFWumE";
+export const API_KEY = import.meta.env.VITE_GOOGLE_MAPS_KEY;

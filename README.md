@@ -4,6 +4,10 @@ This project was bootstrapped with [Create React App](https://github.com/faceboo
 
 Open [https://axmxh.github.io/geowox/](https://axmxh.github.io/geowox/).
 
+## Google Maps key
+
+Copy `.env.example` to `.env.local` and set `VITE_GOOGLE_MAPS_KEY` before you run, build or deploy. `.env.local` is not committed.
+
 ## Available Scripts
 
 In the project directory, you can run:
