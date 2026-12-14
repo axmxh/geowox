@@ -4,11 +4,12 @@
 }
 
 .filters__body{
-    height: 170px;
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
+    gap: 1em;
+    padding: 1em 0;
     select{
-        margin-inline-end: 15em;
         min-width: 150px;
         padding: .5rem 0;
         border: 3px solid #5e74db;
@@ -48,8 +49,11 @@
 
 .property__map{
     flex-basis: 80%;
+    position: relative;
+    height: 60vh;
+    min-height: 350px;
     > div{
-        max-width: 70vw;
+        height: 100%;
     }
 }
 
@@ -58,5 +62,23 @@
     justify-content: space-around;
     > div{
         width: 50%;
+    }
+}
+@media (max-width: 767px){
+    .details{
+        flex-direction: column;
+    }
+    .filters, .stats, .property__details, .property__map{
+        flex-basis: auto;
+    }
+    .property__details{
+        padding-inline-end: 0;
+        margin-bottom: 1em;
+        p.no__details{
+            padding-inline-end: 0;
+        }
+    }
+    .filters__body select{
+        flex: 1 1 100%;
     }
 }

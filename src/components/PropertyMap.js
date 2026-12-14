@@ -5,7 +5,7 @@ import "./styles.scss";
 
 const mapStyles = {
   width: "100%",
-  height: "80%"
+  height: "100%"
 };
 
 function PropertyMap({ google, properties, mapCenter, setSelectedProperty }) {
@@ -37,6 +37,7 @@ function PropertyMap({ google, properties, mapCenter, setSelectedProperty }) {
         google={google}
         zoom={14}
         style={mapStyles}
+        containerStyle={{ position: "relative", width: "100%", height: "100%" }}
         initialCenter={mapCenter}
       >
         {renderMarkers()}
