@@ -39,7 +39,7 @@ function Filters({
             if (bedroom === "") bedroom = "N/A";
             return (
               <option key={i} value={bedroom}>
-                {bedroom}
+                Beds: {bedroom}
               </option>
             );
           })}
@@ -55,7 +55,7 @@ function Filters({
             if (bathroom === "") bathroom = "N/A";
             return (
               <option key={i} value={bathroom}>
-                {bathroom}
+                Baths: {bathroom}
               </option>
             );
           })}

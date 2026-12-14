@@ -11,8 +11,12 @@
     padding: 1em 0;
     select{
         min-width: 150px;
-        padding: .5rem 0;
-        border: 3px solid #5e74db;
+        padding: .5rem 2.25rem .5rem .75rem;
+        -webkit-appearance: none;
+        appearance: none;
+        background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%235e74db' stroke-width='2'/%3E%3C/svg%3E") no-repeat right .75rem center;
+        border-radius: 6px;
+        border: 2px solid #5e74db;
         color: #5e74db;
         font-size: 1em;
         font-weight: 600;
@@ -65,20 +69,50 @@
     }
 }
 @media (max-width: 767px){
-    .details{
+    // Phones: show filters, then the map, then details and the chart.
+    .app{
+        display: flex;
         flex-direction: column;
+        margin: 0 1em 2em;
+    }
+    .app__top, .app__bottom, .details{
+        display: contents;
     }
     .filters, .stats, .property__details, .property__map{
         flex-basis: auto;
     }
-    .property__details{
-        padding-inline-end: 0;
+    .filters{
+        order: 1;
         margin-bottom: 1em;
-        p.no__details{
-            padding-inline-end: 0;
+        h4{
+            margin: 1em 0 .25em;
         }
     }
-    .filters__body select{
-        flex: 1 1 100%;
+    .filters__body{
+        gap: .75em;
+        padding: .5em 0;
+        select{
+            flex: 1 1 100%;
+        }
+    }
+    .property__map{
+        order: 2;
+        height: 50vh;
+        min-height: 300px;
+        margin-bottom: 1em;
+    }
+    .property__details{
+        order: 3;
+        padding-inline-end: 0;
+        p.no__details{
+            padding-inline-end: 0;
+            font-size: 1em;
+        }
+    }
+    .stats{
+        order: 4;
+        width: 100%;
+        max-width: 320px;
+        margin: 0 auto;
     }
 }
