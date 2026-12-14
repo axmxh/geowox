@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/geowox/static/css/main.534cb10f.css",
-    "main.js": "/geowox/static/js/main.7abc5060.js",
+    "main.css": "/geowox/static/css/main.1c02cc06.css",
+    "main.js": "/geowox/static/js/main.c8faebcc.js",
     "index.html": "/geowox/index.html",
-    "main.534cb10f.css.map": "/geowox/static/css/main.534cb10f.css.map",
-    "main.7abc5060.js.map": "/geowox/static/js/main.7abc5060.js.map"
+    "main.1c02cc06.css.map": "/geowox/static/css/main.1c02cc06.css.map",
+    "main.c8faebcc.js.map": "/geowox/static/js/main.c8faebcc.js.map"
   },
   "entrypoints": [
-    "static/css/main.534cb10f.css",
-    "static/js/main.7abc5060.js"
+    "static/css/main.1c02cc06.css",
+    "static/js/main.c8faebcc.js"
   ]
 }
